@@ -88,7 +88,15 @@ async function load(){
   return `<section class="col"><h2>${esc(p)}${top?`<span>högst ${top}</span>`:''}</h2><div class="cards">${mine.map(card).join('')}</div></section>`;
  }).join('');
 }
-load().catch(e=>{document.getElementById('updated').textContent='Kunde inte ladda data.';console.error(e)});
+function equalize(){
+ const cards=[...document.querySelectorAll('.row')];
+ cards.forEach(c=>c.style.minHeight='');
+ const max=Math.max(0,...cards.map(c=>c.offsetHeight));
+ cards.forEach(c=>c.style.minHeight=max+'px');
+}
+let t;window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(equalize,100)});
+if(document.fonts)document.fonts.ready.then(equalize);
+load().then(equalize).catch(e=>{document.getElementById('updated').textContent='Kunde inte ladda data.';console.error(e)});
 }
 </script>
 </body>
