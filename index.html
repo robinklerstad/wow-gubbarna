@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gubbarna i Forever</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#efe9e1,#14110d);--panel:light-dark(#fffaf3,#1f1a14);--ink:light-dark(#1d1812,#efe6d8);
+--mute:light-dark(#6d6253,#a99b86);--line:light-dark(#d9cfc1,#3a3128);--acc:light-dark(#9a5a14,#d79a4a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,14px)}
+h1{font:700 clamp(30px,5vw,44px)/1.05 Cinzel,serif;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 24px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;align-items:start}
+.col h2{font:700 24px/1.1 Cinzel,serif;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--acc)}
+.col h2 span{font:600 14px "Source Sans 3",sans-serif;color:var(--mute);margin-left:6px}
+.cards{display:grid;gap:12px}
+.row{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 14px 16px}
+.av{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--line);display:grid;place-items:center;font:700 28px Cinzel,serif;color:var(--mute);border:3px solid var(--cc,var(--acc))}
+.lvl{font:700 40px/1 Cinzel,serif;color:var(--acc);margin-top:4px}
+.lvl small{display:block;font:600 11px "Source Sans 3",sans-serif;color:var(--mute);letter-spacing:.02em}
+.lvl.unk{color:var(--mute)}
+.name{font-weight:700;font-size:18px;line-height:1.2}
+.meta{color:var(--mute);font-size:14px}
+.cls{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:15px;padding:3px 12px;border-radius:999px;border:1px solid var(--cc,var(--line));color:var(--ink)}
+.cls i{width:10px;height:10px;border-radius:50%;background:var(--cc,var(--mute))}
+.race{color:var(--mute);font-size:14px;margin-top:-2px}
+.profs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:2px}
+.chip{font-size:13px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.chip.sec{color:var(--mute)}
+.chip b{color:var(--acc)}
+a.btn{margin-top:auto;display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:8px;border:1px solid var(--acc);color:var(--acc);text-decoration:none;font-weight:600;white-space:nowrap}
+.row>a.btn{margin-top:auto}.profs{margin-bottom:8px}
+a.btn:hover,a.btn:focus-visible{background:var(--acc);color:light-dark(#fff8ee,#1a130b)}
+@media(max-width:560px){.list{gap:24px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.av{width:56px;height:56px}.lvl{font-size:32px}}
+footer{color:var(--mute);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Gubbarna i Forever</h1>
+<p class="sub" id="updated">Laddar …</p>
+<div class="list" id="list"></div>
+<footer>Level uppdateras automatiskt var 30:e minut från Blizzards API. En karaktär syns först från level 10, och leveln uppdateras när man loggar ut.</footer>
+</div>
+<script>
+{
+const REGION='eu', LOCALE='en-gb';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CC={warrior:'#C69B6D',paladin:'#F48CBA',hunter:'#AAD372',rogue:'#FFF468',priest:'#D9D9D9',shaman:'#0070DD',mage:'#3FC7EB',warlock:'#8788EE',druid:'#FF7C0A'};
+const slug=n=>n.trim().toLowerCase().replace(/\s+/g,'-');
+const armory=n=>`https://worldofwarcraft.blizzard.com/${LOCALE}/forever/${REGION}/armory/character/${encodeURIComponent(slug(n))}`;
+const _ago=ts=>{if(!ts)return'';const m=Math.round((Date.now()-ts)/60000);
+ if(m<60)return`för ${m} min sedan`;const h=Math.round(m/60);if(h<48)return`för ${h} h sedan`;return`för ${Math.round(h/24)} dagar sedan`};
+
+async function load(){
+ const bust='?t='+Date.now();
+ const [chars,data]=await Promise.all([
+  fetch('characters.json'+bust).then(r=>r.json()),
+  fetch('data.json'+bust).then(r=>r.json()).catch(()=>({characters:{}}))
+ ]);
+ const d=data.characters||{};
+ const rows=chars.map(c=>({...c,...(d[slug(c.name)]||{})}))
+  .sort((a,b)=>(b.level??-1)-(a.level??-1)||a.name.localeCompare(b.name));
+ document.getElementById('updated').textContent=data.updated
+  ?`Senast uppdaterad ${new Date(data.updated).toLocaleString('sv-SE',{dateStyle:'short',timeStyle:'short'})}`
+  :'Inte uppdaterad än. Kör workflowet under Actions-fliken.';
+ const card=c=>{
+  const cc=CC[(c.class||'').toLowerCase()]||'';
+  const meta=(c.class?`<span class="cls"><i></i>${esc(c.class)}</span>`:'')+(c.race?`<div class="race">${esc(c.race)}</div>`:'');
+  const lvl=c.level!=null?`<div class="lvl"><small>LEVEL</small>${esc(c.level)}</div>`:`<div class="lvl unk" title="${c.status==='notfound'?'Hittas inte i API:et (under level 10 eller aldrig utloggad)':'Ingen data än'}"><small>LEVEL</small>?</div>`;
+  const av=c.avatar
+   ?`<img class="av" src="${esc(c.avatar)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">`
+   :`<div class="av">${esc(c.name[0])}</div>`;
+  const profs=(c.professions||[]).filter(p=>p.name)
+   .sort((a,b)=>(b.primary-a.primary)||((b.skill??0)-(a.skill??0)))
+   .map(p=>`<span class="chip${p.primary?'':' sec'}">${esc(p.name)}${p.skill!=null?` <b>${esc(p.skill)}</b>`:''}</span>`).join('');
+  return `<div class="row" style="${cc?`--cc:${cc}`:''}">${av}${lvl}<div class="name">${esc(c.name)}</div>${meta}${profs?`<div class="profs">${profs}</div>`:''}<a class="btn" href="${armory(c.name)}" target="_blank" rel="noopener">Armory →</a></div>`;
+ };
+ const players=[...new Set(chars.map(c=>c.player))];
+ document.getElementById('list').innerHTML=players.map(p=>{
+  const mine=rows.filter(c=>c.player===p);
+  const top=Math.max(...mine.map(c=>c.level??0));
+  return `<section class="col"><h2>${esc(p)}${top?`<span>högst ${top}</span>`:''}</h2><div class="cards">${mine.map(card).join('')}</div></section>`;
+ }).join('');
+}
+load().catch(e=>{document.getElementById('updated').textContent='Kunde inte ladda data.';console.error(e)});
+}
+</script>
+</body>
+</html>
