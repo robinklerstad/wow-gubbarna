@@ -1,0 +1,42 @@
+name: Uppdatera levels
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'   # var 30:e minut (GitHub kan fördröja schemalagda körningar)
+  workflow_dispatch:          # gör att du kan köra den manuellt under Actions-fliken
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-levels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Hämta levels från Blizzard
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          BLIZZARD_REGION: eu
+        run: node scripts/update.mjs
+
+      - name: Committa om något ändrats
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "Inga ändringar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Uppdatera levels"
+          git push
