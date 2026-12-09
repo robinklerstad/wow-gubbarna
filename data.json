@@ -1,1 +1,344 @@
-{ "updated": null, "characters": {} }
+{
+  "updated": "2026-12-09T20:41:11.208Z",
+  "characters": {
+    "cleave-clive": {
+      "status": "ok",
+      "level": 30,
+      "class": "Warrior",
+      "race": "Night Elf",
+      "faction": "Alliance",
+      "guild": null,
+      "itemLevel": null,
+      "lastLogin": 1796830262000,
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 167,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 151,
+          "max": 225,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/221/45936861-avatar.jpg"
+    },
+    "feeble-fred": {
+      "status": "ok",
+      "level": 34,
+      "class": "Warlock",
+      "race": "Gnome",
+      "faction": "Alliance",
+      "guild": "Lidan Legion",
+      "itemLevel": null,
+      "lastLogin": 1796587325000,
+      "professions": [
+        {
+          "name": "Tailoring",
+          "skill": 120,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Enchanting",
+          "skill": 206,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 100,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 168,
+          "max": 225,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6942/249/15214841-avatar.jpg"
+    },
+    "headwound-harry": {
+      "status": "ok",
+      "level": 32,
+      "class": "Shaman",
+      "race": "Dwarf",
+      "faction": "Alliance",
+      "guild": "Friends Slaying Dragons",
+      "itemLevel": null,
+      "lastLogin": 1796788476000,
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 101,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 201,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 163,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 154,
+          "max": 225,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6856/21/15686677-avatar.jpg"
+    },
+    "punk-hammerson": {
+      "status": "ok",
+      "level": 38,
+      "class": "Paladin",
+      "race": "Human",
+      "faction": "Alliance",
+      "guild": "Friends Slaying Dragons",
+      "itemLevel": null,
+      "lastLogin": 1796821284000,
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 212,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 189,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 162,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 150,
+          "max": 150,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6856/225/19652065-avatar.jpg"
+    },
+    "poor-potential": {
+      "status": "ok",
+      "level": 27,
+      "class": "Warrior",
+      "race": "Human",
+      "faction": "Alliance",
+      "guild": null,
+      "itemLevel": null,
+      "lastLogin": 1796326103000,
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 154,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Blacksmithing",
+          "skill": 151,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 152,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 188,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 75,
+          "max": 150,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/21/15080213-avatar.jpg"
+    },
+    "sleepy-mcmoonface": {
+      "status": "ok",
+      "level": 35,
+      "class": "Rogue",
+      "race": "Night Elf",
+      "faction": "Alliance",
+      "guild": "Shadowglen",
+      "itemLevel": null,
+      "lastLogin": 1796597654000,
+      "professions": [
+        {
+          "name": "Mining",
+          "skill": 157,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Engineering",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 116,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 132,
+          "max": 225,
+          "primary": false
+        },
+        {
+          "name": "First Aid",
+          "skill": 174,
+          "max": 225,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/125/89528701-avatar.jpg"
+    },
+    "clawdia-leafblower": {
+      "status": "ok",
+      "level": 29,
+      "class": "Druid",
+      "race": "Night Elf",
+      "faction": "Alliance",
+      "guild": "Dumpen",
+      "itemLevel": null,
+      "lastLogin": 1796564506000,
+      "professions": [
+        {
+          "name": "Skinning",
+          "skill": 150,
+          "max": 225,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 112,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 105,
+          "max": 150,
+          "primary": false
+        },
+        {
+          "name": "Fishing",
+          "skill": 140,
+          "max": 150,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6940/10/10696202-avatar.jpg"
+    },
+    "denfule-reborn": {
+      "status": "ok",
+      "level": 44,
+      "class": "Hunter",
+      "race": "Dwarf",
+      "faction": "Alliance",
+      "guild": "Lidan Legion",
+      "itemLevel": null,
+      "lastLogin": 1796834643000,
+      "professions": [
+        {
+          "name": "Leatherworking",
+          "skill": 150,
+          "max": 150,
+          "primary": true
+        },
+        {
+          "name": "Skinning",
+          "skill": 234,
+          "max": 300,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6938/89/43268441-avatar.jpg"
+    },
+    "den-fula": {
+      "status": "ok",
+      "level": 33,
+      "class": "Priest",
+      "race": "Gnome",
+      "faction": "Alliance",
+      "guild": "Lidan Legion",
+      "itemLevel": null,
+      "lastLogin": 1796753460000,
+      "professions": [
+        {
+          "name": "Enchanting",
+          "skill": 20,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Herbalism",
+          "skill": 11,
+          "max": 75,
+          "primary": true
+        },
+        {
+          "name": "Cooking",
+          "skill": 1,
+          "max": 75,
+          "primary": false
+        }
+      ],
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6938/112/95850608-avatar.jpg"
+    }
+  }
+}
