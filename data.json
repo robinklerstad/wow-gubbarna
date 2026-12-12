@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:51:54.623Z",
+  "updated": "2026-12-12T09:59:34.830Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1796998203000,
+      "lastLogin": 1797069241000,
       "professions": [
         {
           "name": "Mining",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1796970145000,
+      "lastLogin": 1797026099000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -114,17 +114,17 @@
     },
     "punk-hammerson": {
       "status": "ok",
-      "level": 38,
+      "level": 39,
       "class": "Paladin",
       "race": "Human",
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1796912222000,
+      "lastLogin": 1797067290000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 215,
+          "skill": 225,
           "max": 225,
           "primary": true
         },
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 46,
+      "level": 47,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1796942768000,
+      "lastLogin": 1797038384000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 240,
+          "skill": 247,
           "max": 300,
           "primary": true
         },
