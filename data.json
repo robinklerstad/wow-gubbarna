@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:59:34.830Z",
+  "updated": "2026-12-13T01:52:08.699Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797069241000,
+      "lastLogin": 1797116269000,
       "professions": [
         {
           "name": "Mining",
@@ -19,7 +19,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 150,
+          "skill": 182,
           "max": 225,
           "primary": true
         },
@@ -120,17 +120,17 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797067290000,
+      "lastLogin": 1797110549000,
       "professions": [
         {
           "name": "Mining",
           "skill": 225,
-          "max": 225,
+          "max": 300,
           "primary": true
         },
         {
           "name": "Blacksmithing",
-          "skill": 150,
+          "skill": 162,
           "max": 225,
           "primary": true
         },
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 47,
+      "level": 48,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797038384000,
+      "lastLogin": 1797121972000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 247,
+          "skill": 253,
           "max": 300,
           "primary": true
         },
@@ -317,7 +317,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1796853285000,
+      "lastLogin": 1797121836000,
       "professions": [
         {
           "name": "Enchanting",
