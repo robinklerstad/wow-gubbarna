@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:52:08.699Z",
+  "updated": "2026-12-13T15:13:21.228Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797116269000,
+      "lastLogin": 1797152843000,
       "professions": [
         {
           "name": "Mining",
@@ -31,7 +31,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 151,
+          "skill": 157,
           "max": 225,
           "primary": false
         }
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1796918726000,
+      "lastLogin": 1797154294000,
       "professions": [
         {
           "name": "Tailoring",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797026099000,
+      "lastLogin": 1797173271000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797110549000,
+      "lastLogin": 1797173238000,
       "professions": [
         {
           "name": "Mining",
@@ -142,7 +142,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 162,
+          "skill": 165,
           "max": 225,
           "primary": false
         },
@@ -284,9 +284,9 @@
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
-      "guild": "Lidan Legion",
+      "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797121972000,
+      "lastLogin": 1797166329000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 253,
+          "skill": 256,
           "max": 300,
           "primary": true
         },
