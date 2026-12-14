@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T15:13:21.228Z",
+  "updated": "2026-12-14T05:48:22.789Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797152843000,
+      "lastLogin": 1797194100000,
       "professions": [
         {
           "name": "Mining",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797173271000,
+      "lastLogin": 1797197328000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -114,17 +114,17 @@
     },
     "punk-hammerson": {
       "status": "ok",
-      "level": 39,
+      "level": 40,
       "class": "Paladin",
       "race": "Human",
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797173238000,
+      "lastLogin": 1797197202000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 225,
+          "skill": 228,
           "max": 300,
           "primary": true
         },
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1796597654000,
+      "lastLogin": 1797191066000,
       "professions": [
         {
           "name": "Mining",
@@ -249,7 +249,7 @@
       "faction": "Alliance",
       "guild": "Dumpen",
       "itemLevel": null,
-      "lastLogin": 1796564506000,
+      "lastLogin": 1797192377000,
       "professions": [
         {
           "name": "Skinning",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797166329000,
+      "lastLogin": 1797204019000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 256,
+          "skill": 266,
           "max": 300,
           "primary": true
         },
@@ -317,7 +317,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797121836000,
+      "lastLogin": 1797204069000,
       "professions": [
         {
           "name": "Enchanting",
@@ -326,9 +326,9 @@
           "primary": true
         },
         {
-          "name": "Herbalism",
-          "skill": 11,
-          "max": 75,
+          "name": "Mining",
+          "skill": 140,
+          "max": 225,
           "primary": true
         },
         {
