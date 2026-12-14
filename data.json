@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:48:22.789Z",
+  "updated": "2026-12-14T23:52:12.556Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797194100000,
+      "lastLogin": 1797263807000,
       "professions": [
         {
           "name": "Mining",
@@ -40,23 +40,23 @@
     },
     "feeble-fred": {
       "status": "ok",
-      "level": 34,
+      "level": 35,
       "class": "Warlock",
       "race": "Gnome",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797154294000,
+      "lastLogin": 1797284521000,
       "professions": [
         {
           "name": "Tailoring",
-          "skill": 120,
-          "max": 150,
+          "skill": 205,
+          "max": 225,
           "primary": true
         },
         {
           "name": "Enchanting",
-          "skill": 206,
+          "skill": 225,
           "max": 225,
           "primary": true
         },
@@ -77,13 +77,13 @@
     },
     "headwound-harry": {
       "status": "ok",
-      "level": 32,
+      "level": 34,
       "class": "Shaman",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797197328000,
+      "lastLogin": 1797286499000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -93,7 +93,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 201,
+          "skill": 225,
           "max": 225,
           "primary": true
         },
@@ -120,11 +120,11 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797197202000,
+      "lastLogin": 1797272580000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 228,
+          "skill": 229,
           "max": 300,
           "primary": true
         },
@@ -142,7 +142,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 165,
+          "skill": 166,
           "max": 225,
           "primary": false
         },
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797191066000,
+      "lastLogin": 1797277927000,
       "professions": [
         {
           "name": "Mining",
@@ -243,23 +243,23 @@
     },
     "clawdia-leafblower": {
       "status": "ok",
-      "level": 29,
+      "level": 32,
       "class": "Druid",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": "Dumpen",
       "itemLevel": null,
-      "lastLogin": 1797192377000,
+      "lastLogin": 1797289252000,
       "professions": [
         {
           "name": "Skinning",
-          "skill": 150,
+          "skill": 165,
           "max": 225,
           "primary": true
         },
         {
           "name": "Herbalism",
-          "skill": 112,
+          "skill": 128,
           "max": 150,
           "primary": true
         },
@@ -272,7 +272,7 @@
         {
           "name": "Fishing",
           "skill": 140,
-          "max": 150,
+          "max": 225,
           "primary": false
         }
       ],
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 48,
+      "level": 49,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797204019000,
+      "lastLogin": 1797289365000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 266,
+          "skill": 269,
           "max": 300,
           "primary": true
         },
@@ -311,13 +311,13 @@
     },
     "den-fula": {
       "status": "ok",
-      "level": 33,
+      "level": 35,
       "class": "Priest",
       "race": "Gnome",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797204069000,
+      "lastLogin": 1797285901000,
       "professions": [
         {
           "name": "Enchanting",
