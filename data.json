@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:52:12.556Z",
+  "updated": "2026-12-15T17:34:23.235Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797284521000,
+      "lastLogin": 1797328798000,
       "professions": [
         {
           "name": "Tailoring",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797286499000,
+      "lastLogin": 1797325054000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -114,13 +114,13 @@
     },
     "punk-hammerson": {
       "status": "ok",
-      "level": 40,
+      "level": 41,
       "class": "Paladin",
       "race": "Human",
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797272580000,
+      "lastLogin": 1797326340000,
       "professions": [
         {
           "name": "Mining",
@@ -130,7 +130,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 162,
+          "skill": 181,
           "max": 225,
           "primary": true
         },
@@ -142,7 +142,7 @@
         },
         {
           "name": "Fishing",
-          "skill": 166,
+          "skill": 167,
           "max": 225,
           "primary": false
         },
@@ -286,12 +286,12 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797289365000,
+      "lastLogin": 1797353848000,
       "professions": [
         {
           "name": "Leatherworking",
           "skill": 150,
-          "max": 150,
+          "max": 225,
           "primary": true
         },
         {
