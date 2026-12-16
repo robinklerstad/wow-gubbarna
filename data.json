@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:34:23.235Z",
+  "updated": "2026-12-16T08:15:31.242Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797263807000,
+      "lastLogin": 1797405499000,
       "professions": [
         {
           "name": "Mining",
@@ -40,18 +40,18 @@
     },
     "feeble-fred": {
       "status": "ok",
-      "level": 35,
+      "level": 36,
       "class": "Warlock",
       "race": "Gnome",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797328798000,
+      "lastLogin": 1797406653000,
       "professions": [
         {
           "name": "Tailoring",
-          "skill": 205,
-          "max": 225,
+          "skill": 232,
+          "max": 300,
           "primary": true
         },
         {
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797326340000,
+      "lastLogin": 1797367154000,
       "professions": [
         {
           "name": "Mining",
@@ -130,7 +130,7 @@
         },
         {
           "name": "Blacksmithing",
-          "skill": 181,
+          "skill": 184,
           "max": 225,
           "primary": true
         },
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 49,
+      "level": 50,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797353848000,
+      "lastLogin": 1797373321000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 269,
+          "skill": 272,
           "max": 300,
           "primary": true
         },
