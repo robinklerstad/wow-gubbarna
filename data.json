@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T08:15:31.242Z",
+  "updated": "2026-12-16T19:02:26.502Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
-      "level": 30,
+      "level": 31,
       "class": "Warrior",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797405499000,
+      "lastLogin": 1797437306000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 167,
+          "skill": 168,
           "max": 225,
           "primary": true
         },
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797406653000,
+      "lastLogin": 1797436412000,
       "professions": [
         {
           "name": "Tailoring",
@@ -83,11 +83,11 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797325054000,
+      "lastLogin": 1797412519000,
       "professions": [
         {
           "name": "Leatherworking",
-          "skill": 101,
+          "skill": 125,
           "max": 150,
           "primary": true
         },
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797367154000,
+      "lastLogin": 1797409493000,
       "professions": [
         {
           "name": "Mining",
@@ -200,17 +200,17 @@
     },
     "sleepy-mcmoonface": {
       "status": "ok",
-      "level": 35,
+      "level": 36,
       "class": "Rogue",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797277927000,
+      "lastLogin": 1797443701000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 157,
+          "skill": 158,
           "max": 225,
           "primary": true
         },
@@ -222,13 +222,13 @@
         },
         {
           "name": "Cooking",
-          "skill": 116,
+          "skill": 132,
           "max": 150,
           "primary": false
         },
         {
           "name": "Fishing",
-          "skill": 132,
+          "skill": 134,
           "max": 225,
           "primary": false
         },
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 50,
+      "level": 51,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797373321000,
+      "lastLogin": 1797432683000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 272,
+          "skill": 297,
           "max": 300,
           "primary": true
         },
