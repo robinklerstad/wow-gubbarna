@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:02:26.502Z",
+  "updated": "2026-12-17T00:58:54.158Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797437306000,
+      "lastLogin": 1797456790000,
       "professions": [
         {
           "name": "Mining",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797436412000,
+      "lastLogin": 1797454914000,
       "professions": [
         {
           "name": "Tailoring",
@@ -206,24 +206,24 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797443701000,
+      "lastLogin": 1797457551000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 158,
+          "skill": 163,
           "max": 225,
           "primary": true
         },
         {
           "name": "Engineering",
-          "skill": 150,
+          "skill": 152,
           "max": 225,
           "primary": true
         },
         {
           "name": "Cooking",
           "skill": 132,
-          "max": 150,
+          "max": 225,
           "primary": false
         },
         {
@@ -234,7 +234,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 174,
+          "skill": 176,
           "max": 225,
           "primary": false
         }
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797432683000,
+      "lastLogin": 1797453188000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -317,7 +317,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797285901000,
+      "lastLogin": 1797450668000,
       "professions": [
         {
           "name": "Enchanting",
