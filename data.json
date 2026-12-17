@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:58:54.158Z",
+  "updated": "2026-12-17T06:53:41.026Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797409493000,
+      "lastLogin": 1797490271000,
       "professions": [
         {
           "name": "Mining",
