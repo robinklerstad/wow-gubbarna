@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:53:22.663Z",
+  "updated": "2026-12-17T18:45:31.183Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797510555000,
+      "lastLogin": 1797520477000,
       "professions": [
         {
           "name": "Mining",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797412519000,
+      "lastLogin": 1797526636000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797501311000,
+      "lastLogin": 1797526408000,
       "professions": [
         {
           "name": "Mining",
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797457551000,
+      "lastLogin": 1797519157000,
       "professions": [
         {
           "name": "Mining",
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 51,
+      "level": 52,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797453188000,
+      "lastLogin": 1797532104000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -296,7 +296,7 @@
         },
         {
           "name": "Skinning",
-          "skill": 297,
+          "skill": 300,
           "max": 300,
           "primary": true
         },
