@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T22:37:13.234Z",
+  "updated": "2026-12-18T01:51:52.617Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
-      "level": 33,
+      "level": 34,
       "class": "Warrior",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797546551000,
+      "lastLogin": 1797551548000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 169,
+          "skill": 173,
           "max": 225,
           "primary": true
         },
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797491621000,
+      "lastLogin": 1797551583000,
       "professions": [
         {
           "name": "Tailoring",
@@ -114,13 +114,13 @@
     },
     "punk-hammerson": {
       "status": "ok",
-      "level": 43,
+      "level": 44,
       "class": "Paladin",
       "race": "Human",
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797544996000,
+      "lastLogin": 1797558074000,
       "professions": [
         {
           "name": "Mining",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797544399000,
+      "lastLogin": 1797547889000,
       "professions": [
         {
           "name": "Leatherworking",
