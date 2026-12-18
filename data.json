@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:30:00.041Z",
+  "updated": "2026-12-18T19:10:52.964Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797596002000,
+      "lastLogin": 1797620915000,
       "professions": [
         {
           "name": "Mining",
@@ -200,17 +200,17 @@
     },
     "sleepy-mcmoonface": {
       "status": "ok",
-      "level": 36,
+      "level": 37,
       "class": "Rogue",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797519157000,
+      "lastLogin": 1797609219000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 163,
+          "skill": 186,
           "max": 225,
           "primary": true
         },
@@ -228,13 +228,13 @@
         },
         {
           "name": "Fishing",
-          "skill": 134,
+          "skill": 138,
           "max": 225,
           "primary": false
         },
         {
           "name": "First Aid",
-          "skill": 176,
+          "skill": 195,
           "max": 225,
           "primary": false
         }
