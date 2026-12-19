@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19T17:45:55.334Z",
+  "updated": "2026-12-19T20:42:14.559Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
-      "level": 34,
+      "level": 35,
       "class": "Warrior",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797639825000,
+      "lastLogin": 1797712448000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 177,
+          "skill": 178,
           "max": 225,
           "primary": true
         },
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797695233000,
+      "lastLogin": 1797706663000,
       "professions": [
         {
           "name": "Tailoring",
