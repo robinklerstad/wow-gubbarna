@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:26:33.695Z",
+  "updated": "2026-12-19T17:45:55.334Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797621094000,
+      "lastLogin": 1797695233000,
       "professions": [
         {
           "name": "Tailoring",
@@ -120,11 +120,11 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797621136000,
+      "lastLogin": 1797689920000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 230,
+          "skill": 231,
           "max": 300,
           "primary": true
         },
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797643930000,
+      "lastLogin": 1797697864000,
       "professions": [
         {
           "name": "Leatherworking",
