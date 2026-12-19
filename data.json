@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:12:04.368Z",
+  "updated": "2026-12-19T13:26:33.695Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -206,11 +206,11 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797639825000,
+      "lastLogin": 1797683859000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 195,
+          "skill": 202,
           "max": 225,
           "primary": true
         },
