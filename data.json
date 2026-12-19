@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:56:38.298Z",
+  "updated": "2026-12-19T01:50:10.612Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,11 +9,11 @@
       "faction": "Alliance",
       "guild": null,
       "itemLevel": null,
-      "lastLogin": 1797620915000,
+      "lastLogin": 1797639825000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 173,
+          "skill": 177,
           "max": 225,
           "primary": true
         },
@@ -200,17 +200,17 @@
     },
     "sleepy-mcmoonface": {
       "status": "ok",
-      "level": 37,
+      "level": 38,
       "class": "Rogue",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797634071000,
+      "lastLogin": 1797639825000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 186,
+          "skill": 195,
           "max": 225,
           "primary": true
         },
@@ -222,7 +222,7 @@
         },
         {
           "name": "Cooking",
-          "skill": 132,
+          "skill": 167,
           "max": 225,
           "primary": false
         },
@@ -234,7 +234,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 195,
+          "skill": 199,
           "max": 225,
           "primary": false
         }
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 52,
+      "level": 53,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797547889000,
+      "lastLogin": 1797643930000,
       "professions": [
         {
           "name": "Leatherworking",
