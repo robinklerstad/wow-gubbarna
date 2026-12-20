@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T23:38:34.381Z",
+  "updated": "2026-12-20T02:47:03.475Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
-      "level": 35,
+      "level": 36,
       "class": "Warrior",
       "race": "Night Elf",
       "faction": "Alliance",
-      "guild": null,
+      "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797712448000,
+      "lastLogin": 1797727049000,
       "professions": [
         {
           "name": "Mining",
@@ -31,7 +31,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 159,
+          "skill": 161,
           "max": 225,
           "primary": false
         }
@@ -200,17 +200,17 @@
     },
     "sleepy-mcmoonface": {
       "status": "ok",
-      "level": 38,
+      "level": 39,
       "class": "Rogue",
       "race": "Night Elf",
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797683859000,
+      "lastLogin": 1797730239000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 202,
+          "skill": 203,
           "max": 225,
           "primary": true
         },
@@ -234,7 +234,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 199,
+          "skill": 219,
           "max": 225,
           "primary": false
         }
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797722565000,
+      "lastLogin": 1797727904000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -311,13 +311,13 @@
     },
     "den-fula": {
       "status": "ok",
-      "level": 35,
+      "level": 36,
       "class": "Priest",
       "race": "Gnome",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797450668000,
+      "lastLogin": 1797727056000,
       "professions": [
         {
           "name": "Enchanting",
