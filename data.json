@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:52:05.717Z",
+  "updated": "2026-12-20T14:57:40.686Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797727049000,
+      "lastLogin": 1797759393000,
       "professions": [
         {
           "name": "Mining",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797756470000,
+      "lastLogin": 1797768068000,
       "professions": [
         {
           "name": "Tailoring",
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797730239000,
+      "lastLogin": 1797765479000,
       "professions": [
         {
           "name": "Mining",
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 53,
+      "level": 54,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797727904000,
+      "lastLogin": 1797775049000,
       "professions": [
         {
           "name": "Leatherworking",
