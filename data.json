@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:10:34.855Z",
+  "updated": "2026-12-22T15:10:25.401Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797864936000,
+      "lastLogin": 1797936399000,
       "professions": [
         {
           "name": "Mining",
@@ -31,7 +31,7 @@
         },
         {
           "name": "First Aid",
-          "skill": 168,
+          "skill": 213,
           "max": 225,
           "primary": false
         }
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797891334000,
+      "lastLogin": 1797951497000,
       "professions": [
         {
           "name": "Tailoring",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1797810176000,
+      "lastLogin": 1797947170000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -311,13 +311,13 @@
     },
     "den-fula": {
       "status": "ok",
-      "level": 36,
+      "level": 37,
       "class": "Priest",
       "race": "Gnome",
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797897406000,
+      "lastLogin": 1797937548000,
       "professions": [
         {
           "name": "Enchanting",
@@ -327,7 +327,7 @@
         },
         {
           "name": "Mining",
-          "skill": 143,
+          "skill": 185,
           "max": 225,
           "primary": true
         },
