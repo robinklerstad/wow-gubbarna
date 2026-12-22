@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:10:25.401Z",
+  "updated": "2026-12-22T20:55:30.277Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797951497000,
+      "lastLogin": 1797953355000,
       "professions": [
         {
           "name": "Tailoring",
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797865321000,
+      "lastLogin": 1797953585000,
       "professions": [
         {
           "name": "Mining",
