@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:45:32.774Z",
+  "updated": "2026-12-23T14:30:28.192Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797987250000,
+      "lastLogin": 1798019556000,
       "professions": [
         {
           "name": "Tailoring",
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797888941000,
+      "lastLogin": 1798022363000,
       "professions": [
         {
           "name": "Mining",
