@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:53:11.373Z",
+  "updated": "2026-12-23T06:45:32.774Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1797985505000,
+      "lastLogin": 1797987250000,
       "professions": [
         {
           "name": "Tailoring",
