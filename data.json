@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:19:00.999Z",
+  "updated": "2026-12-24T00:34:01.636Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797985224000,
+      "lastLogin": 1798068226000,
       "professions": [
         {
           "name": "Mining",
@@ -31,8 +31,8 @@
         },
         {
           "name": "First Aid",
-          "skill": 213,
-          "max": 225,
+          "skill": 270,
+          "max": 300,
           "primary": false
         }
       ],
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1798019556000,
+      "lastLogin": 1798068440000,
       "professions": [
         {
           "name": "Tailoring",
