@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:43:18.664Z",
+  "updated": "2026-12-26T20:34:07.211Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -206,7 +206,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1797953585000,
+      "lastLogin": 1798303845000,
       "professions": [
         {
           "name": "Mining",
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 58,
+      "level": 59,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1798296209000,
+      "lastLogin": 1798313366000,
       "professions": [
         {
           "name": "Leatherworking",
