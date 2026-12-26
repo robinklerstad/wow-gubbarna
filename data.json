@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:42:07.623Z",
+  "updated": "2026-12-26T03:46:35.257Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -280,13 +280,13 @@
     },
     "denfule-reborn": {
       "status": "ok",
-      "level": 57,
+      "level": 58,
       "class": "Hunter",
       "race": "Dwarf",
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1798200162000,
+      "lastLogin": 1798250307000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -317,7 +317,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1798200441000,
+      "lastLogin": 1798248785000,
       "professions": [
         {
           "name": "Enchanting",
