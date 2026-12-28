@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:36:30.067Z",
+  "updated": "2026-12-28T21:15:39.934Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,11 +9,11 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1798453137000,
+      "lastLogin": 1798488465000,
       "professions": [
         {
           "name": "Mining",
-          "skill": 189,
+          "skill": 192,
           "max": 225,
           "primary": true
         },
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1798453206000,
+      "lastLogin": 1798490240000,
       "professions": [
         {
           "name": "Tailoring",
@@ -83,7 +83,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1797878429000,
+      "lastLogin": 1798478661000,
       "professions": [
         {
           "name": "Leatherworking",
@@ -120,7 +120,7 @@
       "faction": "Alliance",
       "guild": "Friends Slaying Dragons",
       "itemLevel": null,
-      "lastLogin": 1798053264000,
+      "lastLogin": 1798478268000,
       "professions": [
         {
           "name": "Mining",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1798414924000,
+      "lastLogin": 1798457347000,
       "professions": [
         {
           "name": "Leatherworking",
