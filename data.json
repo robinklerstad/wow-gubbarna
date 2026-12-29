@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:49:27.374Z",
+  "updated": "2026-12-29T11:50:20.371Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "faction": "Alliance",
       "guild": "Lidan Legion",
       "itemLevel": null,
-      "lastLogin": 1798499209000,
+      "lastLogin": 1798533619000,
       "professions": [
         {
           "name": "Tailoring",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1798503499000,
+      "lastLogin": 1798542135000,
       "professions": [
         {
           "name": "Leatherworking",
