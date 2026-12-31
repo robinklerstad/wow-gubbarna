@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:01:40.127Z",
+  "updated": "2026-12-31T09:39:51.420Z",
   "characters": {
     "cleave-clive": {
       "status": "ok",
@@ -9,7 +9,7 @@
       "faction": "Alliance",
       "guild": "Shadowglen",
       "itemLevel": null,
-      "lastLogin": 1798657999000,
+      "lastLogin": 1798705694000,
       "professions": [
         {
           "name": "Mining",
@@ -286,7 +286,7 @@
       "faction": "Alliance",
       "guild": "Kärnkraft",
       "itemLevel": null,
-      "lastLogin": 1798663176000,
+      "lastLogin": 1798703740000,
       "professions": [
         {
           "name": "Leatherworking",
